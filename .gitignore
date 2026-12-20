@@ -1,6 +1,7 @@
 # Enviroment variables and API keys
 .env
 .env.*
+!.env.example
 
 #python cache
 __pycache__/
