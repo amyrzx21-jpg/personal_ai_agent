@@ -1,0 +1,19 @@
+# Enviroment variables and API keys
+.env
+.env.*
+
+#python cache
+__pycache__/
+*.py[cod]
+
+# Virtual enviroments
+venv/
+.venv/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE setting
+.vscode/ 
